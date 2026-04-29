@@ -1,0 +1,19 @@
+ docker ps
+CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
+
+docker volume ls
+DRIVER    VOLUME NAME
+local     ee1e0344f770253ea09529387499605f1d0401f6d9b9fbfb3b778b2fc4a97855
+local     vol-db-566087
+
+ docker image ls
+                                                                                                                                                                                                                         i Info →   U  In Use
+IMAGE       ID             DISK USAGE   CONTENT SIZE   EXTRA
+mysql:8.0   d0304ed9fdb6        1.1GB          249MB    U   
+
+docker network ls
+NETWORK ID     NAME          DRIVER    SCOPE
+37802e6ff801   bridge        bridge    local
+cbb695aaf5d2   host          host      local
+37512aaca1e7   none          null      local
+7fabc40e65d8   rede-566087   bridge    local
